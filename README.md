@@ -183,3 +183,40 @@ Make sure that the parameter values satisfy the validation rules implemented in 
 ## 6. Saving Fractal Visualisations
 
 If the `.plot()` method supports the `save_path` parameter, you can
+
+
+## 7. Refrences
+
+https://mathworld.wolfram.com/KochSnowflake.html 
+
+https://mathworld.wolfram.com/KochAntisnowflake.html 
+
+https://mathworld.wolfram.com/SierpinskiSieve.html 
+
+https://understanding-recursion.readthedocs.io/en/latest/14%20Sierpinski.html 
+
+https://vknight.org/pfm/building-tools/03-objects/introduction/main.html 
+
+https://vknight.org/pfm/building-tools/05-modularisation/introduction/main.html 
+
+https://vknight.org/pfm/building-tools/06-documentation/introduction/main.html 
+
+https://vknight.org/pfm/building-tools/07-testing/introduction/main.html 
+
+https://docs.python.org/3/tutorial/classes.html 
+
+https://peps.python.org/pep-0008/ 
+
+https://docs.python.org/3/builtins/exceptions.html 
+
+https://numpy.org/doc/2.5/user/absolute_beginners.html 
+
+https://numpy.org/doc/2.5/user/basics.creation.html 
+
+https://numpy.org/doc/2.5/reference/routines.math.html 
+
+https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplots.html 
+
+https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.savefig.html 
+
+https://fractalfoundation.org/resources/what-are-fractals/ 
